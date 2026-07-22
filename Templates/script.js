@@ -38,7 +38,6 @@ document.querySelector("#home .search-bar button").addEventListener("click", fun
     `Location: ${searchInput}\nPrice Range: ${priceRange}\nBedrooms: ${bedrooms}\nHouse Type: ${houseType}`
   );
 });
-
 // Admin dashboard simulation
 document.querySelector("#admin").addEventListener("click", function() {
   alert("Admin dashboard features coming soon!");

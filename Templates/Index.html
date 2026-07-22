@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>House Hunting App</title>
+  <link rel="stylesheet" href="Style.css">
+
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <h2>House Hunting</h2>
+    <ul>
+      <li><a href="Index.html">Home</a></li>
+      <li><a href="Rentals.html">Rentals</a></li>
+      <li><a href="Map.html">Map</a></li>
+      <li><a href="favorites.html">Favorites</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Page -->
+  <section id="home">
+    <h1>Find Your Perfect Rental</h1>
+    <div class="search-bar">
+      <input type="text" placeholder="Search by location, town, estate...">
+      <select>
+        <option>Price Range</option>
+        <option>Below 10,000</option>
+        <option>10,000 - 20,000</option>
+        <option>20,000+</option>
+      </select>
+      <select>
+        <option>Bedrooms</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3+</option>
+      </select>
+      <select>
+        <option>House Type</option>
+        <option>Bedsitter</option>
+        <option>Studio</option>
+        <option>One-Bedroom</option>
+        <option>Two-Bedroom</option>
+        <option>Apartment</option>
+        <option>Bungalow</option>
+      </select>
+      <button>Search</button>
+    </div>
+  </section>
+  <!-- Login/Register -->
+  <section id="auth">
+    <h2>User Login / Register</h2>
+    <form>
+      <input type="text" placeholder="Username">
+      <input type="password" placeholder="Password">
+      <button>Login</button>
+      <button>Register</button>
+    </form>
+  </section>
+
+  <!-- Landlord Dashboard -->
+  <section id="landlord">
+    <h2>Landlord Dashboard</h2>
+    <form>
+      <input type="text" placeholder="House Title">
+      <input type="text" placeholder="Location">
+      <input type="number" placeholder="Price">
+      <input type="text" placeholder="Bedrooms">
+      <input type="text" placeholder="Landlord Name">
+      <input type="tel" placeholder="Landlord Phone">
+      <input type="text" placeholder="Caretaker Name">
+      <input type="tel" placeholder="Caretaker Phone">
+      <button>Post Rental</button>
+    </form>
+  </section>
+
+  <!-- Admin Dashboard -->
+  <section id="admin">
+    <h2>Admin Dashboard</h2>
+    <p>Manage Listings, Users, Reports...</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 House Hunting App. All rights reserved.</p>
+  </footer>
+<script src="script.js"></script>
+
+</body>
+</html>
